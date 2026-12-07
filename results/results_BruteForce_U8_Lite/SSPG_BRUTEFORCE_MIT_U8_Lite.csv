@@ -1,0 +1,18 @@
+Motor Parameters:
+maxMotorAngVelRPM, maxMotorAngVelRadPerSec, maxMotorTorque, maxMotorPower, motorMass, motorDia, motorLength
+4800 , 502.6548245743669 , 2.73 , 1372.2476710880217 , 0.238 , 87.1 , 27.05
+ 
+Gear strength and size parameters:
+FOS, serviceFactor, stressAnalysisMethodName, maxGearBoxDia, maxGearAllowableStressMPa
+1.2 , 1.5 , MIT , 77.1 , 70
+ 
+Optimization Parameters:
+K_mass, K_Eff, K_Width, MODULE_MIN, MODULE_MAX, NUM_PLANET_MIN, NUM_PLANET_MAX, NUM_TEETH_SUN_MIN, NUM_TEETH_PLANET_MIN, GEAR_RATIO_MIN, GEAR_RATIO_MAX, GEAR_RATIO_STEP
+1 , -2 , 0.2 , 0.5 , 1.2 , 3 , 7 , 18 , 28 , 4.0 , 15 , 0.1
+ 
+iter, gearRatio, module, Ns, Np, Nr, numPlanet, fwSunMM, fwPlanetMM, fwRingMM, mass, eff, peakTorque, Cost, Torque_Density, Outer_Bearing_mass, Actuator_width
+3 , 6.521739130434782 , 0.6 , 23 , 52 , 127 , 3 , 9.572 , 9.572 , 9.572 , 0.561 , 0.955 , 17.804 , 0.7823061911734297 , 31.7361853832442 , 0.081 , 66.6224212380237
+
+
+Running Time (sec)
+0.027111291885375977
